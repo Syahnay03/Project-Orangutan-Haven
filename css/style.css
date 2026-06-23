@@ -1,0 +1,135 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eeeeee, #f7f7f7);
+}
+
+/* NAVBAR (BIAR LEBIH HALUS) */
+.navbar {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    /* FIX: dari 500px jadi full */
+    position: relative;
+    overflow: hidden;
+    /* penting untuk video */
+}
+
+/* VIDEO BACKGROUND */
+.bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+/* OVERLAY HERO */
+.overlay {
+    background: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    /* FIX: di atas video */
+}
+
+/* TEXT HERO */
+.hero-text {
+    color: white;
+    margin-left: 80px;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.hero-text p {
+    font-size: 24px;
+    opacity: 0.9;
+}
+
+/* CARD DETAIL */
+.card-detail {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.1),
+        0 2px 10px rgba(0, 0, 0, 0.05);
+
+    margin-top: -80px;
+    transition: 0.3s;
+}
+
+/* HOVER CARD */
+.card-detail:hover {
+    transform: translateY(-5px);
+}
+
+/* JUDUL */
+.judul {
+    color: #5a3b1e;
+    letter-spacing: 1px;
+}
+
+/* INFO TEXT */
+.info {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+/* DESKRIPSI */
+.deskripsi {
+    text-align: justify;
+    line-height: 1.9;
+    font-size: 16px;
+    color: #333;
+}
+
+/* IMAGE */
+img {
+    transition: 0.3s;
+}
+
+/* HOVER IMAGE */
+img:hover {
+    transform: scale(1.03);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .hero-text {
+        margin-left: 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+    }
+
+    .card-detail {
+        padding: 20px;
+        margin-top: -40px;
+    }
+}
