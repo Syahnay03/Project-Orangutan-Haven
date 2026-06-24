@@ -7,7 +7,7 @@
 | Ariyansyah | 2503311041 |
 | Dimas Yudha Ginting | 2503310728 |
 | Muhammad Dzaki Ulwan Hanif |  2503312260 |
-| Agung Rhamadani | Database Engineer |
+| Agung Rhamadani | 2503311620 |
 | Nadia Syahputri | 2503310860 |
 | Raffi Anwar Saputra | 2503310791 |
 | Niko Andrian Situmorang | 2503312222 |
