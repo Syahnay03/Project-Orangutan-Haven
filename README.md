@@ -9,7 +9,7 @@
 | Muhammad Dzaki Ulwan Hanif |  2503312260 |
 | Agung Rhamadani | Database Engineer |
 | Nadia Syahputri | 2503310860 |
-| Raffi Anwar Saputra | System Testing Support |
+| Raffi Anwar Saputra | 2503310791 |
 | Niko Andrian Situmorang | 2503312222 |
 | Hasrat Jovan Zalukhu | 2503311001 |
 
